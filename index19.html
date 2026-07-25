@@ -1,0 +1,344 @@
+<html>
+	<head>
+		<title>css</title>
+		<style type="text/css">	
+			body{
+				margin:0px;
+			}
+			#rmenu{
+					width:50px;
+					height:150px;
+					background:yellow;
+					position:fixed;
+					right:0;
+					top:100px;
+			}
+			#mainarea{
+					width:1200px;
+					height:1500px;
+					background:red;
+					margin:0 auto;
+			}
+			#toparea{
+					width:1200px;
+					height:150px;
+					background:indigo;
+				}			
+			#logoarea{
+					width:150px;
+					height:150px;
+					background:#cce60e;
+					float:left;
+	
+			}
+			#titlearea{
+					width:1050px;
+					height:150px;
+					background:#27b3d6;
+					float:left;
+	
+			}
+			#menuarea{
+					width:1200px;
+					height:40px;
+					background:orange;
+					float:left;
+					position:sticky;
+					top:0;
+					z-index:1000;
+			}
+			#menuarea ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#menuarea ul li{
+					float:left;
+			}
+			#menuarea ul li a:link,#menuarea ul li a:visited{
+					text-decoration:none;
+					color:red;
+					background:yellow;
+					padding:10px 25px;
+					display:block;
+					border-right:solid 1px black;
+			}
+			#menuarea ul li a:hover{ 
+					color:yellow;
+					background:red;
+					
+			}
+			
+			#slidearea{
+					width:1200px;
+					height:600px;
+					background:blue;
+					float:left;
+					padding:0;
+			
+			}			
+			#darea{
+					width:1200px;
+					height:300px;
+					background:red;
+					float:left;
+			}
+			#leftarea{					
+					width:500px;
+					height:200px;
+					background:#d99818;
+					float:left;
+					margin:50px;
+			}			
+			#rightarea{					
+					width:500px;
+					height:200px;
+					background:blue;
+					float:left;
+					margin:50px;
+					overflow-X:auto;
+					
+					
+
+			}
+			#rightarea table{					
+					width:200px;
+					height:150px;
+					background:pink;
+					border-collapse:collapse;
+					
+			}
+			#rightarea table, #rightarea table tr th,#rightarea table tr td{					
+					border:solid 1px black;
+					
+			}
+
+			*/#rightarea table tr:nth-child(odd){
+					background:green;
+			}/*
+
+			/*#rightarea table tr:first-child{
+					background:white;
+			}*/
+			#rightarea table tr:hover{
+					background:orange;
+			}								
+			#boxarea{
+					width:1200px;
+					height:300px;
+					background:skyblue;
+					float:left;
+			}
+			.box{
+					width:260px;
+					height:160px;
+					background:red;
+					float:left;
+					margin:50px;
+					position:relative;
+					overflow:hidden;
+					
+			}
+			.box img{
+					width:100%;
+					height:100%;
+			}
+			.details{
+					width:100%;
+					position:absolute;
+					text-align:center;
+					padding:10px,0;
+					background: linear-gradiant(to top, white, transparent);
+					font-weight:bold;
+					bottom:-200px;
+					transition:all 2s;
+			}
+			.box:hover .details{
+					bottom:0;
+			}		
+			#footerarea{
+					width:1200px;
+					height:410px;
+					background:black;
+					float:left;
+			}
+			#footer1{
+					width:200px;
+					height:310px;
+					background:#eb88e2;
+					float:left;
+					margin:50px;
+			}
+			#footer1 ul{
+					list-style-type:none;
+					list-style-image:url('https://www.mpsckp.com/images/arr.png');
+					list-style-position:inside;
+			}
+			#footer2{
+					width:200px;
+					height:310px;
+					background:#c744bb;
+					float:left;
+					margin:50px;
+			}
+			#footer2 ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#footer2 ul li a:link, #footer2 ul li a:visited{
+					text-decoration:none;
+					color:red;
+			}
+			#footer2 ul li a:hover{ 
+					color:yellow;
+			}
+			#footer3{
+					width:200px;
+					height:310px;
+					background:#912a88;
+					float:left;
+					margin:50px;
+			}
+			#footer3 ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#footer3 ul li a:link, #footer3 ul li a:visited{
+					text-decoration:none;
+					color:red;
+					background:yellow;
+					padding:10px 25px;
+					display:block;
+					border-bottom:solid 1px black;
+			}
+			#footer3 ul li a:hover{ 
+					color:yellow;
+					background:red;
+					
+			}
+
+			#footer4{
+					width:200px;
+					height:310px;
+					background:#4d0b47;
+					float:left;
+					margin:50px;
+			}
+		
+
+				
+
+							
+		</style>
+	</head>
+	<body>
+		<div id="rmenu"></div>
+		<div id="mainarea">
+			<div id="toparea">
+				<div id="logoarea"></div>
+				<div id="titlearea"></div>
+			</div>
+			<div id="menuarea"><ul>
+							<li> <a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							<li><a href="#">gallery</a></li>
+							<li><a href="#">contact</a></li>
+							<li><a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							
+							<li><a href="#">contact</a></li>
+						</ul>
+			</div>
+			<div id="slidearea">
+				<video width="100%" height="100%"  loop controls poster="pink.jpeg">
+					<source src="rain.mp4.mp4" type="video/mp4" >
+				</video>
+			</div>
+			<div id="darea">
+				<div id="leftarea"></div>
+				<div id="rightarea">
+					<table>
+						<tr>
+							<th>name</th>
+							<th>roll</th>
+						</tr>
+						<tr>
+							<td>komal</td>
+							<td>17</td>
+						</tr>
+					</table>
+				</div>
+			</div>
+
+			<div id="boxarea">
+				<div class="box">
+					<img src="1.png">
+					<div class="details">XYZ
+					</div>
+			</div>
+				<div class="box">
+					<img src="1.png">
+					<div class="details">XYZ
+					</div>
+
+				</div>
+				<div class="box">
+					<img src="1.png">
+					<div class="details">XYZ
+					</div>
+				</div>
+			</div>
+
+			<div id="footerarea">
+				<div id="footer1"><ul>
+							<li>home</li>
+							<li>about</li>
+							<li>gallery</li>
+							<li>contact</li>
+							<li>home</li>
+							<li>about</li>
+							<li>gallery</li>
+							<li>contact</li>
+							<li>home</li>
+							<li>about</li>
+							<li>gallery</li>
+							<li>contact</li>
+						</ul>
+						</div>
+				<div id="footer2"><ul>
+							<li> <a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							<li><a href="#">gallery</a></li>
+							<li><a href="#">contact</a></li>
+							<li><a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							<li><a href="#">gallery</a></li>
+							<li><a href="#">contact</a></li>
+							<li><a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							<li><a href="#">gallery</a></li>
+							<li><a href="#">contact</a></li>
+						</ul>
+				</div>
+
+				<div id="footer3"><ul>
+							<li> <a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							<li><a href="#">gallery</a></li>
+							<li><a href="#">contact</a></li>
+							<li><a href="#">home</a></li>
+							<li><a href="#">about</a></li>
+							
+							<li><a href="#">contact</a></li>
+						</ul></div>
+				<div id="footer4"></div>
+
+			</div>
+
+			
+		</div>
+		
+	</body>
+</html>
