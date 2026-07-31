@@ -1,0 +1,261 @@
+			body{
+				margin:0px;
+			}
+			#rmenu{
+					width:50px;
+					height:150px;
+					background:yellow;
+					position:fixed;
+					right:0;
+					top:100px;
+			}
+			#mainarea{
+					width:1200px;
+					height:1500px;
+					background:red;
+					margin:0 auto;
+			}
+			#toparea{
+					width:1200px;
+					height:150px;
+					background:indigo;
+				}			
+			#logoarea{
+					width:150px;
+					height:150px;
+					background:#cce60e;
+					float:left;
+	
+			}
+			#titlearea{
+					width:1050px;
+					height:150px;
+					background:#27b3d6;
+					float:left;
+	
+			}
+			#menuarea{
+					width:1200px;
+					height:40px;
+					background:orange;
+					float:left;
+					position:sticky;
+					top:0;
+					z-index:1000;
+			}
+			#menuarea ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#menuarea ul li{
+					float:left;
+			}
+			#menuarea ul li a:link,#menuarea ul li a:visited{
+					text-decoration:none;
+					color:blue;
+					background:yellow;
+					padding:10px 25px;
+					display:block;
+					border-right:solid 1px black;
+			}
+			#menuarea ul li a:hover{ 
+					color:yellow;
+					background:red;
+					
+			}
+			#slidearea{
+					width:1200px;
+					height:600px;
+					background:white;
+					float:left;
+					padding:0;
+					overflow:hidden;
+			}
+			@keyframes square{
+					0%{
+						background:url('1.png') no-repeat;
+					}
+					10%{
+						background:url('2.png') no-repeat;
+					}
+					20%{
+						background:url('3.png') no-repeat;
+					}
+					30%{
+						background:url('4.png') no-repeat;
+					}
+					40%{
+						background:url('5.png') no-repeat;
+					}
+					50%{
+						background:url('6.png') no-repeat;
+					}
+					60%{
+						background:url('7.png') no-repeat;
+					}
+					70%{
+						background:url('8.png') no-repeat;
+					}
+					80%{
+						background:url('9.png') no-repeat;
+					}
+					90%{
+						background:url('10.png') no-repeat;
+					}
+					100%{
+						background:url('11.png') no-repeat;
+					}
+			}
+			#squarearea{
+					width:100px;
+					height:100px;
+					background:yellow;
+					animation-name:square;
+					animation-duration:4s;
+					animation-iteration-count:infinite;
+					animation-delay:1s;
+					animation-timing-function:ease-in-out;
+			}
+			#darea{
+					width:1200px;
+					height:300px;
+					background:red;
+					float:left;
+			}
+			#leftarea{					
+					width:500px;
+					height:200px;
+					background:#d99818;
+					float:left;
+					margin:50px;
+			}			
+			#rightarea{					
+					width:500px;
+					height:200px;
+					background:blue;
+					float:left;
+					margin:50px;
+					overflow-X:auto;
+			}
+			#rightarea table{					
+					width:200px;
+					height:150px;
+					background:pink;
+					border-collapse:collapse;
+			}
+			#rightarea table, #rightarea table tr th,#rightarea table tr td{					
+					border:solid 1px black;
+			}
+
+			*/#rightarea table tr:nth-child(odd){
+					background:green;
+			}/*
+
+			/*#rightarea table tr:first-child{
+					background:white;
+			}*/
+			#rightarea table tr:hover{
+					background:orange;
+			}								
+			#boxarea{
+					width:1200px;
+					height:300px;
+					background:skyblue;
+					float:left;
+			}
+			.box{
+					width:260px;
+					height:160px;
+					background:red;
+					float:left;
+					margin:50px;
+					position:relative;
+					overflow:hidden;
+			}
+			.box img{
+					width:100%;
+					height:100%;
+			}
+			.details{
+					width:100%;
+					height:5px;
+					position:absolute;
+					text-align:center;
+					background:red;
+					font-weight:bold;
+					bottom:0px;
+					transition:all 2s;
+			}
+			.box:hover .details{
+					height:100%;
+			}		
+			#footerarea{
+					width:1200px;
+					height:410px;
+					background:black;
+					float:left;
+			}
+			#footer1{
+					width:200px;
+					height:310px;
+					background:#eb88e2;
+					float:left;
+					margin:50px;
+			}
+			#footer1 ul{
+					list-style-type:none;
+					list-style-image:url('https://www.mpsckp.com/images/arr.png');
+					list-style-position:inside;
+			}
+			#footer2{
+					width:200px;
+					height:310px;
+					background:#c744bb;
+					float:left;
+					margin:50px;
+			}
+			#footer2 ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#footer2 ul li a:link, #footer2 ul li a:visited{
+					text-decoration:none;
+					color:red;
+			}
+			#footer2 ul li a:hover{ 
+					color:yellow;
+			}
+			#footer3{
+					width:200px;
+					height:310px;
+					background:#912a88;
+					float:left;
+					margin:50px;
+			}
+			#footer3 ul{
+					list-style:none;
+					margin:0px;
+					padding:0px;
+			}
+			#footer3 ul li a:link, #footer3 ul li a:visited{
+					text-decoration:none;
+					color:red;
+					background:yellow;
+					padding:10px 25px;
+					display:block;
+					border-bottom:solid 1px black;
+			}
+			#footer3 ul li a:hover{ 
+					color:yellow;
+					background:red;
+					
+			}
+			#footer4{
+					width:200px;
+					height:310px;
+					background:#4d0b47;
+					float:left;
+					margin:50px;
+			}				
