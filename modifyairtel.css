@@ -1,0 +1,155 @@
+.harea{
+    background: white;
+}
+.harea ul li{
+    list-style-type: none;
+    float:left;
+    margin-right: 25px;
+    font-weight: bold;
+}
+.top .bgcolor{
+    background: white !important;
+}
+.top ul li{
+    list-style-type: none;
+    margin-left: 25px;
+    display: inline-block;
+    font-weight: 500px;
+}
+.top .logo img{
+    width: 20%;
+}
+.barea{
+    background: #F7F7FA;
+    color:black;
+    text-align: center;
+    padding: 30px;
+}
+.barea .ibox img{
+    margin: 10px;
+    width: 30%;
+    padding: 10px 5px;
+    margin-left: 4px !important;
+
+
+}
+.box{
+    padding:5px;  
+    border:1px solid black;
+    width:600px;
+}
+.box1{
+    border:1px solid black;
+    width:100px;
+    
+}
+.rarea{
+    padding:50px 0;
+    background:#F7F7FA;
+
+}
+.row .col h1{
+    text-align: center;
+    color:#292C37;
+    margin-bottom:30px;
+    margin-top:20px;
+}
+.box{
+    padding:1px;
+    border-radius:8px;
+    background-color: #FFF;
+}
+.box img{
+    padding:1px;
+    width:100%;
+    border-radius: 10px 10px 0 0;
+    margin-bottom:0px;
+    
+}
+.head h6{
+    margin:10px;
+}
+.para{
+    margin:10px;
+}
+.button{
+    margin:15px;
+    padding:10px ;
+}
+.button button{
+    background-color: black;
+    color:#FFF;
+    padding:8px 15px;
+    margin-right:10px;
+    border-radius:10px;
+    border:0px;
+}
+.button a{
+    text-decoration: none;
+
+}
+.bg{
+    background-image: url(https://images.panda.org/);
+}
+.f h1{
+    margin-top:20px;
+    color:#FFF;
+}
+.farea{
+    margin-top:20px;
+    background-color: #F7F7FA;
+    margin-top:90px;
+}
+.farea h2{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.farea a{
+    text-decoration:none;
+
+    
+}
+.B{
+    padding: 30px;
+    border:1px solid  #F7F7FA ;
+    margin-top:20px;
+    border-radius:10px;
+    width:20%
+}
+.farea .B{
+    background-color:#FFF;
+    width:20%;
+    margin-bottom:20px;
+    padding:20px;
+    margin-right:30px;
+}
+
+.B img{
+    width:20%;
+    margin-bottom:7px;
+}
+.lastarea ul li{
+    list-style: none;
+    margin: 5px;
+}
+.lastarea a:link, .lastarea ul li a:visited{
+    text-decoration:none;
+    color: black;
+	text-decoration:none;
+}
+.lastarea ul li a:hover{
+	color:red;
+}
+.nav-link{
+    color: red;
+}
+.nav-link:hover{
+    color: green;
+}
+.active{
+    color: blue !important;
+    font-weight: bold;
+}
+.xyzbg{
+    background: yellowgreen;
+}
