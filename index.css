@@ -1,0 +1,162 @@
+header{
+    background-color: #D5B455;
+} 
+header p{
+    color:#800000;
+}
+.book{
+    background-color:#800000 ;
+    color:white;
+    padding:5px 10px;
+    border-radius:14px;
+
+}
+.book:hover{
+        background-color: #D5B455;
+         color:#800000;
+
+}
+.top{
+    background: black;
+}
+.logo img{
+    width:38%;
+}
+.list ul li{
+    list-style: none;
+    float:left;
+    color:white;
+    margin-left:21px;
+    padding-top:10px;
+}
+.list ul li button{
+    padding:3px 7px;
+    border-radius:8px;
+    background:black;
+    color:#D5B455 ;
+    border:black;
+}
+.list ul li button:hover{
+    color:#800000;
+    background-color: #D5B455;
+}
+.meta {
+    padding-top:10px;
+    text-align:left;
+}
+.meta h5{
+    color:white;
+    font-size: x-large;
+    text-align:left;
+}
+.meta p{
+    color:white;
+    text-align:left;
+}
+.welcome{
+    margin-top:70px;
+    padding-bottom:20px;
+}
+.head{
+    margin-left:150px;
+    margin-right:150px;
+}
+.head h1{
+    text-align: center;
+    text-shadow: black 1px;
+    color:#DBA817;
+    margin-bottom:20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-style:italic;
+    margin-top:20px;
+}
+.head h5{
+    text-align: center;
+    margin-left: 10px;
+    color:#80848C;
+    font-size: large;
+    line-height: 40px;
+    margin-top:20px;
+    word-spacing: 100px;
+    
+}
+.wimg img{
+    width:70%;
+    margin-top:60px;
+    margin-left:100px;
+    border-radius:20px;
+}
+.wpara{
+    margin-top:60px;
+    font-size: large;
+    margin-right:50px;
+}
+.warea h4{
+    font-size:80px;
+    line-height: 10px;
+    font-weight: bolder;
+}
+.o h1 {
+    text-align: center;
+    font-family: cursive;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.i {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.i img {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+}
+
+.bgi {
+    background-image: url("rkbg1.webp");
+    background-attachment: fixed;
+    width: 100%;
+}
+
+.cap {
+    border: 1px solid white;
+    margin: 100px 40px;
+    border-radius: 15px;
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.cap h3 {
+    color: white;
+    border-bottom: 1px dashed white;
+    font-size: 20px;
+    padding: 12px;
+    margin: 0;
+}
+
+.cap p {
+    color: white;
+    padding: 0 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+.bg1{
+    background-color:  rgba(195, 5, 53, 0.7);
+}
+.bg2{
+    background-color: rgb(37,103,125,0.7);
+
+}
+.bg3{
+    background-color:rgb(235,92,35,0.7);
+    padding-bottom:65px;
+
+}
+.wedarea{
+    margin-top:31px;
+}
+.ii img{
+    width:99%;
+}
